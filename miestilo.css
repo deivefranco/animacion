@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f3f3f3;
+    padding: 40px;
+  }
+  
+  h1 {
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .imagen {
+    width: 250px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    animation: mover 4s infinite ease-in-out;
+  }
+  
+  /* Animación */
+  @keyframes mover {
+    0% {
+      transform: translateY(0);
+    }
+    25% {
+      transform: translateY(-30px) rotate(5deg);
+    }
+    50% {
+      transform: translateY(0) rotate(-5deg);
+    }
+    75% {
+      transform: translateY(20px) scale(1.05);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+  
